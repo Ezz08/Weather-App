@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background: linear-gradient(135deg, #101828, #1e1b4b);
+}
+
+.container {
+    background-image: linear-gradient(135deg, #312e81, #4338ca, #6366f1);
+    backdrop-filter: blur(10px);
+    width: 90%;
+    max-width: 470px;
+    color: #FFF;
+    margin: 40px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+/* SEARCH BAR */
+.search {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 10px 25px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+
+.search button {
+    border: none;
+    outline: none;
+    background: #f1f5f9;
+    color: #4338ca;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    cursor: pointer;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    transition: 0.2s;
+}
+
+.search button i {
+    font-size: 20px;
+}
+
+.search button:hover {
+    background-color: #211f54;
+}
+
+/* END SEARCH BAR */
+
+/* MAIN CONTENT */
+.weather-icon {
+    width: 170px;
+    margin-top: 30px;
+}
+
+.weather h1 {
+    font-size: 80px;
+    font-weight: 500;
+}
+
+.weather h2 {
+    font-size: 45px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+
+.details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 90px;
+}
+
+.details .col {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.humidity,
+.wind {
+    font-size: 23px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.loading,
+.error {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+.loading {
+    color: white;
+}
+
+.error {
+    color: #ff6b6b;
+}
+
+/* END MAIN CONTENT */
+
+/* RESPONSIVE - TABLET */
+@media (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .container {
+        width: 85%;
+        max-width: 470px;
+        margin: 50px auto;
+        padding: 35px 25px;
+    }
+
+    .search input {
+        height: 50px;
+        font-size: 16px;
+        padding: 10px 18px;
+    }
+
+    .search button {
+        width: 50px;
+        height: 50px;
+        flex-shrink: 0;
+    }
+
+    .weather-icon {
+        width: 140px;
+        margin-top: 25px;
+    }
+
+    .weather h1 {
+        font-size: 65px;
+    }
+
+    .weather h2 {
+        font-size: 35px;
+    }
+
+    .details {
+        padding: 0 5px;
+        margin-top: 60px;
+        gap: 15px;
+    }
+
+    .col img {
+        width: 32px;
+    }
+
+    .humidity,
+    .wind {
+        font-size: 20px;
+    }
+}
