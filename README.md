@@ -8,7 +8,7 @@ https://ezz08.github.io/Weather-App/
 
 ## 📸 Screenshot
 
-![Weather App Screenshot](./img/Screenshot 2026-12-19 200436.png)
+![Weather App Screenshot](./img/Screenshot%202026-12-19%20200436.png)
 
 ## ✨ Features
 
