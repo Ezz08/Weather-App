@@ -34,7 +34,7 @@ https://ezz08.github.io/Weather-App/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Ezz08/Weather-App.git
    ```
 
 4. Open `index.html` in your browser.
